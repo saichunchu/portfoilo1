@@ -306,7 +306,7 @@ class _PortfolioHomeState extends State<PortfolioHome> {
             'Let’s work together on your next product.',
             style: TextStyle(
               color: Colors.white70,
-              fontSize: 18,
+              fontSize: 16,
             ),
           ),
         ],
